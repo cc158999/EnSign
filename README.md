@@ -2,10 +2,10 @@
 
 ### 也欢迎试试我做的另外两款 App
 
-| [Maskable](https://dama.cam/) · 滚动长截图与隐私打码 | [Piki Cam](https://apps.apple.com/app/id6822244047) · 灵动岛贴纸相机 |
+| [Maskable](https://dama.cam/) · 全能截图工具 | [Piki Cam](https://apps.apple.com/app/id6822244047) · 灵动岛贴纸相机 |
 | :---: | :---: |
-| **想分享群聊，又不想公开群友的身份？**<br>滚动截取整段对话，自动替换群友的昵称和头像。<br>同一个人始终用同一套化名和头像，方便读懂对话。<br><br>还能自动识别手机号、地址和二维码并打码。<br>**识别和编辑都在设备上完成，图片无需上传。** | 把随手拍的照片变成白边贴纸，<br>摇一摇手机，看照片慢慢显影。 |
-| [访问官网 ↗](https://dama.cam/)　·　[App Store ↗](https://apps.apple.com/app/id6804118307) | [在 App Store 查看 ↗](https://apps.apple.com/app/id6822244047) |
+| 智能隐私打码、滚动长截图、图片拼接、文字修改、<br>聊天匿名化、设备带壳截图、图片标注与水印。<br><br>纯本地处理，保护你的隐私。 | 把随手拍的照片变成白边贴纸，<br>摇一摇手机，看照片慢慢显影。 |
+| [官方网站 ↗](https://dama.cam/)　·　[App Store 下载 ↗](https://apps.apple.com/app/id6804118307) | [在 App Store 查看 ↗](https://apps.apple.com/app/id6822244047) |
 
 </div>
 
